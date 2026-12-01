@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Performance | Skillora</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <header class="header-section">
+        <div class="header-container"><a class="brand-logo" href="home.html"><img class="brand-image"
+                    src="images/skillora-logo.png" alt="Skillora — Learn with purpose"></a>
+            <nav class="header-nav"><a href="home.html">Home</a><a href="courses.html">Courses</a><a
+                    href="dashboard.html">My Learning</a><a class="active" href="performance.html">Performance</a><a
+                    href="recommendations.html">Discover</a></nav>
+            <div class="header-actions"><a class="btn btn-outline" href="dashboard.html">My Dashboard</a><button
+                    class="mobile-menu" aria-label="Toggle menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button></div>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero compact-hero">
+            <div class="section-container">
+                <p class="section-label">YOUR LEARNING DATA</p>
+                <h1>Progress in <span>perspective.</span></h1>
+                <p class="section-subtitle">Reflect on your effort, celebrate your wins, and find your next improvement.
+                </p>
+            </div>
+        </section>
+        <section class="section performance-section">
+            <div class="section-container">
+                <div class="dashboard-stats" id="performance-stats"></div>
+                <div class="chart-grid">
+                    <div class="panel chart-panel">
+                        <div class="panel-heading">
+                            <div>
+                                <p class="section-label">QUIZ PERFORMANCE</p>
+                                <h2>Score trend</h2>
+                            </div><span class="chart-note">Recent attempts</span>
+                        </div><canvas id="score-chart"></canvas>
+                    </div>
+                    <div class="panel chart-panel">
+                        <div class="panel-heading">
+                            <div>
+                                <p class="section-label">LEARNING DISTRIBUTION</p>
+                                <h2>Course categories</h2>
+                            </div>
+                        </div><canvas id="category-chart"></canvas>
+                    </div>
+                    <div class="panel chart-panel wide-chart">
+                        <div class="panel-heading">
+                            <div>
+                                <p class="section-label">LEARNING ACTIVITY</p>
+                                <h2>Minutes studied</h2>
+                            </div><span class="chart-note">Last 7 days</span>
+                        </div><canvas id="activity-chart"></canvas>
+                    </div>
+                </div>
+                <div class="panel">
+                    <div class="panel-heading">
+                        <div>
+                            <p class="section-label">QUIZ HISTORY</p>
+                            <h2>Your attempts</h2>
+                        </div><a href="quiz.html" class="text-link">Practice again <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="table-wrap">
+                        <table class="score-table">
+                            <thead>
+                                <tr>
+                                    <th>Quiz</th>
+                                    <th>Attempt date</th>
+                                    <th>Score</th>
+                                    <th>Result</th>
+                                </tr>
+                            </thead>
+                            <tbody id="quiz-history"></tbody>
+                        </table>
+                    </div>
+                    <div class="empty-state hidden" id="quiz-history-empty">
+                        <p>No quiz attempts yet. Take your first quiz to see your performance here.</p><a
+                            href="quiz.html" class="btn btn-primary">Start a quiz</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer-section">
+        <div class="footer-container">
+            <div class="footer-head">
+                <div class="footer-brand">
+                    <a class="brand-logo footer-logo" href="home.html"><img class="brand-image"
+                            src="images/skillora-logo.png" alt="Skillora — Learn with purpose"></a>
+                    <p>LEARN WITH PURPOSE.</p>
+                </div>
+                <nav class="footer-navigation" aria-label="Footer navigation">
+                    <h3>EXPLORE</h3>
+                    <ul class="footer-navigation1">
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="dashboard.html">My Learning</a></li>
+                        <li><a href="performance.html">Performance</a></li>
+                        <li><a href="recommendations.html">Discover</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-contact">
+                    <h3>GET IN TOUCH</h3>
+                    <a href="mailto:hello@skillora.com"><i class="fa-solid fa-envelope"></i> hello@skillora.com</a>
+                    <h6>Need help with your learning journey? Reach out and we’ll be happy to help.</h6>
+                </div>
+                <div class="footer-social">
+                    <h3>FOLLOW ALONG</h3>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-square-instagram"></i></a>
+                        <a href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <small class="copyright">© 2026 Skillora Learning.</small>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/app.js"></script>
+    <script>Skillora.renderPerformance();</script>
+</body>
+
+</html>

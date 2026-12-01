@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz | Skillora</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <header class="header-section">
+        <div class="header-container"><a class="brand-logo" href="home.html"><img class="brand-image"
+                    src="images/skillora-logo.png" alt="Skillora — Learn with purpose"></a>
+            <nav class="header-nav"><a href="home.html">Home</a><a href="courses.html">Courses</a><a
+                    href="dashboard.html">My Learning</a><a href="performance.html">Performance</a><a
+                    href="recommendations.html">Discover</a></nav>
+            <div class="header-actions"><a class="btn btn-outline" href="dashboard.html">My Dashboard</a><button
+                    class="mobile-menu" aria-label="Toggle menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button></div>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero compact-hero">
+            <div class="section-container">
+                <p class="section-label">KNOWLEDGE CHECK</p>
+                <h1>Practice & <span>improve.</span></h1>
+                <p class="section-subtitle">Choose a quiz topic, challenge your understanding, and get instant feedback.
+                </p>
+            </div>
+        </section>
+        <section class="section quiz-section">
+            <div class="section-container">
+                <div class="quiz-layout">
+                    <aside class="panel quiz-sidebar">
+                        <p class="section-label">QUIZ SETUP</p>
+                        <h3>Choose your topic</h3><select id="quiz-topic">
+                            <option value="Web Development">Web Development</option>
+                            <option value="JavaScript">JavaScript</option>
+                            <option value="Data Science">Data Science</option>
+                            <option value="UI/UX Design">UI/UX Design</option>
+                            <option value="Business">Business</option>
+                        </select>
+                        <div class="quiz-info">
+                            <div><i class="fa-regular fa-circle-question"></i><span>5 questions</span></div>
+                            <div><i class="fa-regular fa-clock"></i><span>No time limit</span></div>
+                            <div><i class="fa-solid fa-bolt"></i><span>Instant feedback</span></div>
+                        </div><button id="start-quiz" class="btn btn-primary full-btn">Start quiz <i
+                                class="fa-solid fa-arrow-right"></i></button>
+                    </aside>
+                    <div class="panel quiz-main" id="quiz-main">
+                        <div class="quiz-welcome">
+                            <div class="quiz-welcome-icon"><i class="fa-solid fa-brain"></i></div>
+                            <p class="section-label">READY WHEN YOU ARE</p>
+                            <h2>Little practice.<br>Big progress.</h2>
+                            <p>Select a topic on the left and hit start. Your results will be saved to your performance
+                                dashboard.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer-section">
+        <div class="footer-container">
+            <div class="footer-head">
+                <div class="footer-brand">
+                    <a class="brand-logo footer-logo" href="home.html"><img class="brand-image"
+                            src="images/skillora-logo.png" alt="Skillora — Learn with purpose"></a>
+                    <p>LEARN WITH PURPOSE.</p>
+                </div>
+                <nav class="footer-navigation" aria-label="Footer navigation">
+                    <h3>EXPLORE</h3>
+                    <ul class="footer-navigation1">
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="dashboard.html">My Learning</a></li>
+                        <li><a href="performance.html">Performance</a></li>
+                        <li><a href="recommendations.html">Discover</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-contact">
+                    <h3>GET IN TOUCH</h3>
+                    <a href="mailto:hello@skillora.com"><i class="fa-solid fa-envelope"></i> hello@skillora.com</a>
+                    <h6>Need help with your learning journey? Reach out and we’ll be happy to help.</h6>
+                </div>
+                <div class="footer-social">
+                    <h3>FOLLOW ALONG</h3>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-square-instagram"></i></a>
+                        <a href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <small class="copyright">© 2026 Skillora Learning.</small>
+        </div>
+    </footer>
+    <script src="js/app.js"></script>
+    <script>Skillora.initQuiz();</script>
+</body>
+
+</html>

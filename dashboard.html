@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Learning | Skillora</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <header class="header-section">
+        <div class="header-container"><a class="brand-logo" href="home.html"><img class="brand-image"
+                    src="images/skillora-logo.png" alt="Skillora — Learn with purpose"></a>
+            <nav class="header-nav"><a href="home.html">Home</a><a href="courses.html">Courses</a><a class="active"
+                    href="dashboard.html">My Learning</a><a href="performance.html">Performance</a><a
+                    href="recommendations.html">Discover</a></nav>
+            <div class="header-actions"><a class="btn btn-outline" href="courses.html">Explore Courses</a><button
+                    class="mobile-menu" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button></div>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero compact-hero">
+            <div class="section-container">
+                <p class="section-label">YOUR PERSONAL SPACE</p>
+                <h1>Welcome back, <span>learner.</span></h1>
+                <p class="section-subtitle">Every little session adds up. Ready for your next one?</p>
+            </div>
+        </section>
+        <section class="section dashboard-section">
+            <div class="section-container">
+                <div class="dashboard-stats" id="dashboard-stats"></div>
+                <div class="dashboard-columns">
+                    <div class="dashboard-main">
+                        <div class="panel">
+                            <div class="panel-heading">
+                                <div>
+                                    <p class="section-label">IN PROGRESS</p>
+                                    <h2>Your courses</h2>
+                                </div><a href="courses.html" class="text-link">Browse courses <i
+                                        class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                            <div id="enrolled-courses" class="enrolled-list"></div>
+                        </div>
+                        <div class="panel">
+                            <div class="panel-heading">
+                                <div>
+                                    <p class="section-label">RECENT ACTIVITY</p>
+                                    <h2>Learning timeline</h2>
+                                </div>
+                            </div>
+                            <div id="learning-activity" class="activity-list"></div>
+                        </div>
+                    </div>
+                    <aside class="dashboard-side">
+                        
+                        <div class="panel quick-panel">
+                            <p class="section-label">QUICK ACTION</p>
+                            <h3>Ready for a challenge?</h3>
+                            <p>Test what you've learned and get instant feedback.</p><a href="quiz.html"
+                                class="btn btn-primary full-btn">Take a quiz <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                        <div class="panel goal-panel">
+                            <p class="section-label">WEEKLY GOAL</p>
+                            <h3>3 hours this week</h3>
+                            <div class="goal-track"><span id="weekly-goal-fill"></span></div>
+                            <p id="weekly-goal-text">0 / 180 minutes completed</p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer-section">
+        <div class="footer-container">
+            <div class="footer-head">
+                <div class="footer-brand">
+                    <a class="brand-logo footer-logo" href="home.html"><img class="brand-image"
+                            src="images/skillora-logo.png" alt="Skillora — Learn with purpose"></a>
+                    <p>LEARN WITH PURPOSE.</p>
+                </div>
+                <nav class="footer-navigation" aria-label="Footer navigation">
+                    <h3>EXPLORE</h3>
+                    <ul class="footer-navigation1">
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="dashboard.html">My Learning</a></li>
+                        <li><a href="performance.html">Performance</a></li>
+                        <li><a href="recommendations.html">Discover</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-contact">
+                    <h3>GET IN TOUCH</h3>
+                    <a href="mailto:hello@skillora.com"><i class="fa-solid fa-envelope"></i> hello@skillora.com</a>
+                    <h6>Need help with your learning journey? Reach out and we’ll be happy to help.</h6>
+                </div>
+                <div class="footer-social">
+                    <h3>FOLLOW ALONG</h3>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-square-instagram"></i></a>
+                        <a href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <small class="copyright">© 2026 Skillora Learning.</small>
+        </div>
+    </footer>
+    <script src="js/app.js"></script>
+    <script>Skillora.renderDashboard();</script>
+</body>
+
+</html>

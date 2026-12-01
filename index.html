@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Register</title>
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+    <div class="login-section">
+        <div class="login-card">
+            <div class="tab-buttons">
+                <button type="button" id="show-login" class="tab-btn" role="tab" aria-controls="login-box" aria-selected="true">LOGIN</button>
+                <button type="button" id="show-register" class="tab-btn" role="tab" aria-controls="register-box" aria-selected="false">REGISTER</button>
+            </div>
+
+            <p id="message" role="status" aria-live="polite"></p>
+
+            <!-- LOGIN SECTION -->
+            <div id="login-box" class="login-form">
+                <div class="login-heading">
+                    <p>WELCOME BACK</p>
+                    <h1>SIGN IN</h1>
+                </div>
+
+                <div class="form-group">
+                    <label for="login-username">USERNAME</label>
+                    <input type="text" id="login-username" placeholder="Enter your username">
+                </div>
+
+                <div class="form-group">
+                    <label for="login-password">PASSWORD</label>
+                    <input type="password" id="login-password" placeholder="Enter your password">
+                </div>
+
+                <button type="button" class="login-btn">START LEARNING</button>
+            </div>
+
+            <!-- REGISTER SECTION -->
+            <div id="register-box" class="login-form" style="display: none;">
+                <div class="login-heading">
+                    <p>JOIN PLATFORM</p>
+                    <h1>CREATE ACCOUNT</h1>
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-fullname">FULL NAME</label>
+                    <input type="text" id="reg-fullname" placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-username">USERNAME</label>
+                    <input type="text" id="reg-username" placeholder="Choose a username">
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-password">PASSWORD</label>
+                    <input type="password" id="reg-password" placeholder="Create a password">
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-confirm">CONFIRM PASSWORD</label>
+                    <input type="password" id="reg-confirm" placeholder="Confirm your password">
+                </div>
+
+                <button type="button" class="register-btn">REGISTER</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/storage.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>

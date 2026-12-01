@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses | Skillora</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <header class="header-section">
+        <div class="header-container"><a class="brand-logo" href="home.html"><img class="brand-image"
+                    src="images/skillora-logo.png" alt="Skillora — Learn with purpose"></a>
+            <nav class="header-nav"><a href="home.html">Home</a><a class="active" href="courses.html">Courses</a><a
+                    href="dashboard.html">My Learning</a><a href="performance.html">Performance</a><a
+                    href="recommendations.html">Discover</a></nav>
+            <div class="header-actions"><a class="btn btn-outline" href="dashboard.html">My Dashboard</a><button
+                    class="mobile-menu" aria-label="Toggle menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button></div>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero">
+            <div class="section-container">
+                <p class="section-label">COURSE LIBRARY</p>
+                <h1>Find your next <span>skill.</span></h1>
+                <p class="section-subtitle">Browse, explore, and enroll in courses designed to move you forward.</p>
+                
+            </div>
+        </section>
+        <section class="section courses-section">
+            <div class="section-container">
+                <div class="section-heading row-heading">
+                    <div>
+                        <p class="section-label">LEARN SOMETHING NEW</p>
+                        <h2>Course catalog</h2>
+                    </div><button class="btn btn-primary" id="open-add-course"><i class="fa-solid fa-plus"></i> Add
+                        course</button>
+                </div>
+                <div class="course-grid" id="course-grid"></div>
+                <div class="empty-state hidden" id="course-empty"><i class="fa-solid fa-book-open"></i>
+                    <h3>No courses found</h3>
+                    <p>Try changing your search or filters.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer-section">
+        <div class="footer-container">
+            <div class="footer-head">
+                <div class="footer-brand">
+                    <a class="brand-logo footer-logo" href="home.html"><img class="brand-image"
+                            src="images/skillora-logo.png" alt="Skillora — Learn with purpose"></a>
+                    <p>LEARN WITH PURPOSE.</p>
+                </div>
+                <nav class="footer-navigation" aria-label="Footer navigation">
+                    <h3>EXPLORE</h3>
+                    <ul class="footer-navigation1">
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="dashboard.html">My Learning</a></li>
+                        <li><a href="performance.html">Performance</a></li>
+                        <li><a href="recommendations.html">Discover</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-contact">
+                    <h3>GET IN TOUCH</h3>
+                    <a href="mailto:hello@skillora.com"><i class="fa-solid fa-envelope"></i> hello@skillora.com</a>
+                    <h6>Need help with your learning journey? Reach out and we’ll be happy to help.</h6>
+                </div>
+                <div class="footer-social">
+                    <h3>FOLLOW ALONG</h3>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-square-instagram"></i></a>
+                        <a href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <small class="copyright">© 2026 Skillora Learning.</small>
+        </div>
+    </footer>
+    <div class="modal-backdrop hidden" id="course-modal">
+        <div class="modal"><button class="modal-close" id="close-course-modal"><i
+                    class="fa-solid fa-xmark"></i></button>
+            <p class="section-label">COURSE EDITOR</p>
+            <h2 id="course-modal-title">Add a course</h2>
+            <form id="course-form"><input type="hidden" id="edit-course-id"><label>Course title<input id="course-title"
+                        required maxlength="80" placeholder="e.g. JavaScript Essentials"></label><label>Category<input
+                        id="course-form-category" required placeholder="Web Development"></label><label>Level<select
+                        id="course-form-level">
+                        <option>Beginner</option>
+                        <option>Intermediate</option>
+                        <option>Advanced</option>
+                    </select></label><label>Duration (hours)<input id="course-duration" type="number" min="1" max="200"
+                        required></label><label>Short description<textarea id="course-description" rows="3"
+                        required></textarea></label><label>Icon (Font Awesome name)<input id="course-icon"
+                        placeholder="fa-code"></label>
+                <div class="form-actions"><button type="button" class="btn btn-secondary"
+                        id="cancel-course">Cancel</button><button type="submit" class="btn btn-primary">Save
+                        course</button></div>
+            </form>
+        </div>
+    </div>
+    <script src="js/app.js"></script>
+    <script>Skillora.renderCoursesPage();</script>
+</body>
+
+</html>
